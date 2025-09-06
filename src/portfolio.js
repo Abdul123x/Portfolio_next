@@ -25,7 +25,7 @@ const greeting = {
   subTitle:
     "A passionate individual who always thrives to work on end to end products which develop sustainable and scalable social and technical systems to create impact.",
   resumeLink:
-    "https://drive.google.com/file/d/1V7I5IRzHXLaikWTPtMtGsJofoFiSQYoY/view?usp=drive_link",
+    "https://drive.google.com/file/d/1WpP8pMzaKk_tZpFn5mQaWOm5AyuQ4b7w/view?usp=drive_link",
   // portfolio_repository: "https://github.com/Moeez37/Portfolio",
   githubProfile: "https://github.com/Abdul123x",
 };
