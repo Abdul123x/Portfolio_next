@@ -69,7 +69,7 @@ class Contact extends Component {
                 </p>
                 <div className="blogsite-btn-div">
                   <Button
-                    text="Visit My Blogsite"
+                    text="Visit My LinkedIn"
                     newTab={true}
                     href={blogSection.link}
                     theme={theme}
@@ -120,12 +120,12 @@ class Contact extends Component {
                   {phoneSection["subtitle"]}
                 </p>
                 <div className="address-btn-div">
-                  <Button
+                  {/* <Button
                     text="Visit on Google Maps"
                     newTab={true}
                     href={addressSection.location_map_link}
                     theme={theme}
-                  />
+                  /> */}
                 </div>
               </div>
             </div>

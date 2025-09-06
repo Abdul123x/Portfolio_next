@@ -2,10 +2,10 @@
   "data": [
     {
       "id": "R_kgDOJWL0-POS",
-      "name": "mern-pos-system",
-      "createdAt": "2023-04-13T04:18:19Z",
-      "url": "https://github.com/Moeez37",
-      "description": "A point-of-sale system built using MongoDB, Express, React, and Node.js.",
+      "name": "Resturant Website",
+      "createdAt": "2024-04-13T04:18:19Z",
+      "url": "https://github.com/Abdul123x/resturant-website",
+      "description": "A complete restaurant website with online ordering and reservation features.",
       "isFork": false,
       "languages": [
         {
@@ -23,39 +23,11 @@
       ]
     },
     {
-      "id": "R_kgDOJWL0-ECOM",
-      "name": "django-ecommerce",
-      "createdAt": "2022-03-13T20:41:33Z",
-      "url": "https://github.com/Moeez37",
-      "description": "An e-commerce platform built using Django and Django REST framework.",
-      "isFork": false,
-      "languages": [
-        {
-          "name": "Python",
-          "iconifyClass": "logos-python"
-        }
-      ]
-    },
-    {
-      "id": "R_kgDOJWL0-BANKING",
-      "name": "java-banking-app",
-      "createdAt": "2021-11-26T17:56:07Z",
-      "url": "https://github.com/Moeez37",
-      "description": "A banking application developed with Java Spring Boot framework.",
-      "isFork": false,
-      "languages": [
-        {
-          "name": "Java",
-          "iconifyClass": "logos-java"
-        }
-      ]
-    },
-    {
       "id": "R_kgDOJWL0-REACTAPP",
-      "name": "react-task-manager",
-      "createdAt": "2022-02-11T14:50:20Z",
-      "url": "https://github.com/Moeez37",
-      "description": "A task management application built using ReactJS.",
+      "name": "Gemini Clone",
+      "createdAt": "2024-15-11T14:50:20Z",
+      "url": "https://github.com/Abdul123x/Gemini-clone",
+      "description": "A Fully Responsive Gemini website clone using ReactJS, REST API, and CSS.",
       "isFork": false,
       "languages": [
         {
@@ -74,32 +46,10 @@
     },
     {
       "id": "R_kgDOJWL0-CRM",
-      "name": "django-crm-system",
-      "createdAt": "2021-05-14T09:33:20Z",
-      "url": "https://github.com/Moeez37",
-      "description": "A customer relationship management system built with Django.",
-      "isFork": false,
-      "languages": [
-        {
-          "name": "Python",
-          "iconifyClass": "logos-python"
-        },
-        {
-          "name": "HTML",
-          "iconifyClass": "logos-html-5"
-        },
-        {
-          "name": "CSS",
-          "iconifyClass": "logos-css-3"
-        }
-      ]
-    },
-    {
-      "id": "R_kgDOJWL0-MESSENGER",
-      "name": "mern-messenger-app",
-      "createdAt": "2022-09-25T14:50:20Z",
-      "url": "https://github.com/Moeez37",
-      "description": "A real-time messenger application using MongoDB, Express, React, and Node.js.",
+      "name": "Book Store Using NodeJS",
+      "createdAt": "2025-07-14T09:33:20Z",
+      "url": "https://github.com/Abdul123x/Book-store-using-node",
+      "description": "A complete Bokk Store using NodeJS, Express, MongoDB, and EJS.",
       "isFork": false,
       "languages": [
         {
@@ -117,16 +67,16 @@
       ]
     },
     {
-      "id": "R_kgDOJWL0-BOOKSTORE",
-      "name": "java-online-bookstore",
-      "createdAt": "2020-12-30T11:22:10Z",
-      "url": "https://github.com/Moeez37",
-      "description": "An online bookstore application developed with Java Spring Boot.",
+      "id": "R_kgDOJWL0-MESSENGER",
+      "name": "Food Delivery App",
+      "createdAt": "2024-09-25T14:50:20Z",
+      "url": "https://github.com/Abdul123x/Food-delivery-website",
+      "description": "A Food delivery application using MongoDB, Express, React, and Node.js.",
       "isFork": false,
       "languages": [
         {
-          "name": "Java",
-          "iconifyClass": "logos-java"
+          "name": "JavaScript",
+          "iconifyClass": "logos-javascript"
         },
         {
           "name": "HTML",
